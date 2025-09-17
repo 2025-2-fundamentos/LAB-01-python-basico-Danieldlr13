@@ -12,5 +12,5 @@ def pregunta_01():
 
     Rta/
     214
-
     """
+    return "1"
