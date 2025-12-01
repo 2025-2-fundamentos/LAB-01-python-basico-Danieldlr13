@@ -12,5 +12,11 @@ def pregunta_01():
 
     Rta/
     214
+
     """
-    return "1"
+    total = 0
+    with open("files/input/data.csv", "r") as file:
+        for line in file:
+            columns = line.split("\t")
+            total += int(columns[1])
+    return total
